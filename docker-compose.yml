@@ -1,0 +1,71 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: heatshield-db
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-heatshield}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-heatshield}
+      POSTGRES_DB: ${POSTGRES_DB:-heatshield}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./supabase/migrations:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U heatshield -d heatshield"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: heatshield-backend
+    env_file:
+      - .env.example
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql://heatshield:heatshield@db:5432/heatshield}
+      BOUNDARIES_GEOJSON_PATH: /app/data/sample/nagpur_pilot_zones.geojson
+      SATELLITE_JSON_PATH: /app/data/sample/satellite_sample.json
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data:ro
+      - ./scripts:/app/scripts:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+  worker:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: heatshield-worker
+    command: ["python", "-m", "app.worker"]
+    env_file:
+      - .env.example
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql://heatshield:heatshield@db:5432/heatshield}
+      BOUNDARIES_GEOJSON_PATH: /app/data/sample/nagpur_pilot_zones.geojson
+      SATELLITE_JSON_PATH: /app/data/sample/satellite_sample.json
+    volumes:
+      - ./data:/app/data:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: heatshield-frontend
+    ports:
+      - "5173:5173"
+    environment:
+      VITE_API_BASE_URL: http://localhost:8000/api/v1
+    depends_on:
+      - backend
+
+volumes:
+  pgdata:

@@ -1,0 +1,1069 @@
+{
+  "type": "FeatureCollection",
+  "name": "Nagpur Pilot Analysis Zones (EPSG:4326)",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "disclaimer": "Pilot analysis zones, not official ward boundaries",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-01",
+        "zone_code": "NGP-01",
+        "name": "Hingna Industrial Belt",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.099,
+        "centroid_lon": 79.0265,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.015,
+                21.085
+              ],
+              [
+                79.038,
+                21.085
+              ],
+              [
+                79.038,
+                21.113
+              ],
+              [
+                79.015,
+                21.113
+              ],
+              [
+                79.015,
+                21.085
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-02",
+        "zone_code": "NGP-02",
+        "name": "Trimurti Nagar",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.099,
+        "centroid_lon": 79.0495,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.038,
+                21.085
+              ],
+              [
+                79.061,
+                21.085
+              ],
+              [
+                79.061,
+                21.113
+              ],
+              [
+                79.038,
+                21.113
+              ],
+              [
+                79.038,
+                21.085
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-03",
+        "zone_code": "NGP-03",
+        "name": "Pratap Nagar",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.099,
+        "centroid_lon": 79.0725,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.061,
+                21.085
+              ],
+              [
+                79.084,
+                21.085
+              ],
+              [
+                79.084,
+                21.113
+              ],
+              [
+                79.061,
+                21.113
+              ],
+              [
+                79.061,
+                21.085
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-04",
+        "zone_code": "NGP-04",
+        "name": "Manish Nagar",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.099,
+        "centroid_lon": 79.0955,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.084,
+                21.085
+              ],
+              [
+                79.107,
+                21.085
+              ],
+              [
+                79.107,
+                21.113
+              ],
+              [
+                79.084,
+                21.113
+              ],
+              [
+                79.084,
+                21.085
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-05",
+        "zone_code": "NGP-05",
+        "name": "Besa-Beltarodi",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.099,
+        "centroid_lon": 79.1185,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.107,
+                21.085
+              ],
+              [
+                79.13,
+                21.085
+              ],
+              [
+                79.13,
+                21.113
+              ],
+              [
+                79.107,
+                21.113
+              ],
+              [
+                79.107,
+                21.085
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-06",
+        "zone_code": "NGP-06",
+        "name": "Ajni Railway Colony",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.099,
+        "centroid_lon": 79.1415,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.13,
+                21.085
+              ],
+              [
+                79.153,
+                21.085
+              ],
+              [
+                79.153,
+                21.113
+              ],
+              [
+                79.13,
+                21.113
+              ],
+              [
+                79.13,
+                21.085
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-07",
+        "zone_code": "NGP-07",
+        "name": "Dharampeth",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.127,
+        "centroid_lon": 79.0265,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.015,
+                21.113
+              ],
+              [
+                79.038,
+                21.113
+              ],
+              [
+                79.038,
+                21.141
+              ],
+              [
+                79.015,
+                21.141
+              ],
+              [
+                79.015,
+                21.113
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-08",
+        "zone_code": "NGP-08",
+        "name": "Ramdaspeth",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.127,
+        "centroid_lon": 79.0495,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.038,
+                21.113
+              ],
+              [
+                79.061,
+                21.113
+              ],
+              [
+                79.061,
+                21.141
+              ],
+              [
+                79.038,
+                21.141
+              ],
+              [
+                79.038,
+                21.113
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-09",
+        "zone_code": "NGP-09",
+        "name": "Dhantoli",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.127,
+        "centroid_lon": 79.0725,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.061,
+                21.113
+              ],
+              [
+                79.084,
+                21.113
+              ],
+              [
+                79.084,
+                21.141
+              ],
+              [
+                79.061,
+                21.141
+              ],
+              [
+                79.061,
+                21.113
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-10",
+        "zone_code": "NGP-10",
+        "name": "Sitabuldi Core",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.127,
+        "centroid_lon": 79.0955,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.084,
+                21.113
+              ],
+              [
+                79.107,
+                21.113
+              ],
+              [
+                79.107,
+                21.141
+              ],
+              [
+                79.084,
+                21.141
+              ],
+              [
+                79.084,
+                21.113
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-11",
+        "zone_code": "NGP-11",
+        "name": "Mahal Old City",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.127,
+        "centroid_lon": 79.1185,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.107,
+                21.113
+              ],
+              [
+                79.13,
+                21.113
+              ],
+              [
+                79.13,
+                21.141
+              ],
+              [
+                79.107,
+                21.141
+              ],
+              [
+                79.107,
+                21.113
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-12",
+        "zone_code": "NGP-12",
+        "name": "Sakkardara",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.127,
+        "centroid_lon": 79.1415,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.13,
+                21.113
+              ],
+              [
+                79.153,
+                21.113
+              ],
+              [
+                79.153,
+                21.141
+              ],
+              [
+                79.13,
+                21.141
+              ],
+              [
+                79.13,
+                21.113
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-13",
+        "zone_code": "NGP-13",
+        "name": "Civil Lines",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.155,
+        "centroid_lon": 79.0265,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.015,
+                21.141
+              ],
+              [
+                79.038,
+                21.141
+              ],
+              [
+                79.038,
+                21.169
+              ],
+              [
+                79.015,
+                21.169
+              ],
+              [
+                79.015,
+                21.141
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-14",
+        "zone_code": "NGP-14",
+        "name": "Sadar Bazaar",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.155,
+        "centroid_lon": 79.0495,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.038,
+                21.141
+              ],
+              [
+                79.061,
+                21.141
+              ],
+              [
+                79.061,
+                21.169
+              ],
+              [
+                79.038,
+                21.169
+              ],
+              [
+                79.038,
+                21.141
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-15",
+        "zone_code": "NGP-15",
+        "name": "Gandhibagh",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.155,
+        "centroid_lon": 79.0725,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.061,
+                21.141
+              ],
+              [
+                79.084,
+                21.141
+              ],
+              [
+                79.084,
+                21.169
+              ],
+              [
+                79.061,
+                21.169
+              ],
+              [
+                79.061,
+                21.141
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-16",
+        "zone_code": "NGP-16",
+        "name": "Itwari Market",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.155,
+        "centroid_lon": 79.0955,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.084,
+                21.141
+              ],
+              [
+                79.107,
+                21.141
+              ],
+              [
+                79.107,
+                21.169
+              ],
+              [
+                79.084,
+                21.169
+              ],
+              [
+                79.084,
+                21.141
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-17",
+        "zone_code": "NGP-17",
+        "name": "Lakadganj",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.155,
+        "centroid_lon": 79.1185,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.107,
+                21.141
+              ],
+              [
+                79.13,
+                21.141
+              ],
+              [
+                79.13,
+                21.169
+              ],
+              [
+                79.107,
+                21.169
+              ],
+              [
+                79.107,
+                21.141
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-18",
+        "zone_code": "NGP-18",
+        "name": "Nandanvan",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.155,
+        "centroid_lon": 79.1415,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.13,
+                21.141
+              ],
+              [
+                79.153,
+                21.141
+              ],
+              [
+                79.153,
+                21.169
+              ],
+              [
+                79.13,
+                21.169
+              ],
+              [
+                79.13,
+                21.141
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-19",
+        "zone_code": "NGP-19",
+        "name": "Seminary Hills",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.183,
+        "centroid_lon": 79.0265,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.015,
+                21.169
+              ],
+              [
+                79.038,
+                21.169
+              ],
+              [
+                79.038,
+                21.197
+              ],
+              [
+                79.015,
+                21.197
+              ],
+              [
+                79.015,
+                21.169
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-20",
+        "zone_code": "NGP-20",
+        "name": "Mankapur",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.183,
+        "centroid_lon": 79.0495,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.038,
+                21.169
+              ],
+              [
+                79.061,
+                21.169
+              ],
+              [
+                79.061,
+                21.197
+              ],
+              [
+                79.038,
+                21.197
+              ],
+              [
+                79.038,
+                21.169
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-21",
+        "zone_code": "NGP-21",
+        "name": "Jaripatka",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.183,
+        "centroid_lon": 79.0725,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.061,
+                21.169
+              ],
+              [
+                79.084,
+                21.169
+              ],
+              [
+                79.084,
+                21.197
+              ],
+              [
+                79.061,
+                21.197
+              ],
+              [
+                79.061,
+                21.169
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-22",
+        "zone_code": "NGP-22",
+        "name": "Kamptee Road",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.183,
+        "centroid_lon": 79.0955,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.084,
+                21.169
+              ],
+              [
+                79.107,
+                21.169
+              ],
+              [
+                79.107,
+                21.197
+              ],
+              [
+                79.084,
+                21.197
+              ],
+              [
+                79.084,
+                21.169
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-23",
+        "zone_code": "NGP-23",
+        "name": "Pardi East",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.183,
+        "centroid_lon": 79.1185,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.107,
+                21.169
+              ],
+              [
+                79.13,
+                21.169
+              ],
+              [
+                79.13,
+                21.197
+              ],
+              [
+                79.107,
+                21.197
+              ],
+              [
+                79.107,
+                21.169
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "NGP-24",
+        "zone_code": "NGP-24",
+        "name": "Koradi Buffer",
+        "boundary_type": "pilot_analysis_zone",
+        "boundary_disclaimer": "Pilot analysis zones, not official ward boundaries",
+        "centroid_lat": 21.183,
+        "centroid_lon": 79.1415,
+        "area_km2": 7.4,
+        "is_official_ward": false,
+        "data_year": 2024
+      },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                79.13,
+                21.169
+              ],
+              [
+                79.153,
+                21.169
+              ],
+              [
+                79.153,
+                21.197
+              ],
+              [
+                79.13,
+                21.197
+              ],
+              [
+                79.13,
+                21.169
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

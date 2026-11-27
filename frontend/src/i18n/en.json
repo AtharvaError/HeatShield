@@ -1,0 +1,31 @@
+{
+  "appTitle": "HeatShield Nagpur",
+  "tagline": "AI-Powered Urban Heat Risk & Community Protection (SDG 3, 11, 13)",
+  "nav": {
+    "citizen": "Citizen Map",
+    "authority": "Authority Centre",
+    "sources": "Data & Methodology",
+    "pitch": "Pitch Mode (P)"
+  },
+  "hero": {
+    "headline": "Know which Nagpur zones are hottest right now — and who needs protection first.",
+    "subhead": "Live & modelled neighbourhood heat intelligence combining air temperature, satellite surface heat, green cover, population exposure, and mapped cooling access.",
+    "findMyArea": "Find My Area",
+    "reportIssue": "Report Heat Issue",
+    "searchPlaceholder": "Search Nagpur locality (e.g. Itwari, Sitabuldi, Dharampeth)..."
+  },
+  "impact": {
+    "exposed": "Exposed in High / Very High Zones",
+    "vulnerable": "Children (0-5) & Elderly (65+) at Risk",
+    "facilities": "Mapped Cooling & Water Points",
+    "insufficient": "Zones with Insufficient Data"
+  },
+  "tips": {
+    "title": "Heat Safety Actions (12:00 – 16:00)",
+    "t1": "Drink water or ORS every 30 minutes even if not thirsty.",
+    "t2": "Avoid direct outdoor labour between 12:00 PM and 4:00 PM.",
+    "t3": "Check on elderly neighbours, infants, and outdoor workers.",
+    "t4": "Seek nearest shaded park, NMC piao, or cooling centre."
+  },
+  "footerDisclaimer": "HeatShield provides an experimental, data-informed view of neighborhood heat conditions and population exposure to support awareness and preventive planning. It does not replace official weather alerts or medical advice."
+}

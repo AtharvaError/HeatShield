@@ -1,0 +1,1565 @@
+{
+  "generated_at": "2026-11-27T13:08:41.225200+00:00",
+  "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+  "status": "SAMPLE",
+  "facilities": [
+    {
+      "osm_id": "sample-NGP-01-0",
+      "osm_type": "node",
+      "zone_id": "NGP-01",
+      "category": "hospital",
+      "name": "Hingna Industrial Belt Urban Health Centre",
+      "lat": 21.101,
+      "lon": 79.0295,
+      "tags": {
+        "name": "Hingna Industrial Belt Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-01-1",
+      "osm_type": "node",
+      "zone_id": "NGP-01",
+      "category": "school",
+      "name": "Hingna Industrial Belt Municipal School",
+      "lat": 21.102,
+      "lon": 79.0225,
+      "tags": {
+        "name": "Hingna Industrial Belt Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-01-2",
+      "osm_type": "node",
+      "zone_id": "NGP-01",
+      "category": "drinking_water",
+      "name": "Hingna Industrial Belt Public Piao",
+      "lat": 21.097,
+      "lon": 79.0245,
+      "tags": {
+        "name": "Hingna Industrial Belt Public Piao",
+        "amenity": "drinking_water",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-02-0",
+      "osm_type": "node",
+      "zone_id": "NGP-02",
+      "category": "hospital",
+      "name": "Trimurti Nagar Urban Health Centre",
+      "lat": 21.101,
+      "lon": 79.0525,
+      "tags": {
+        "name": "Trimurti Nagar Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-02-1",
+      "osm_type": "node",
+      "zone_id": "NGP-02",
+      "category": "school",
+      "name": "Trimurti Nagar Municipal School",
+      "lat": 21.102,
+      "lon": 79.0455,
+      "tags": {
+        "name": "Trimurti Nagar Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-02-2",
+      "osm_type": "node",
+      "zone_id": "NGP-02",
+      "category": "park",
+      "name": "Trimurti Nagar Neighbourhood Park",
+      "lat": 21.095,
+      "lon": 79.0515,
+      "tags": {
+        "name": "Trimurti Nagar Neighbourhood Park",
+        "amenity": "park",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-02-3",
+      "osm_type": "node",
+      "zone_id": "NGP-02",
+      "category": "drinking_water",
+      "name": "Trimurti Nagar Public Piao",
+      "lat": 21.097,
+      "lon": 79.0475,
+      "tags": {
+        "name": "Trimurti Nagar Public Piao",
+        "amenity": "drinking_water",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-03-0",
+      "osm_type": "node",
+      "zone_id": "NGP-03",
+      "category": "hospital",
+      "name": "Pratap Nagar Urban Health Centre",
+      "lat": 21.101,
+      "lon": 79.0755,
+      "tags": {
+        "name": "Pratap Nagar Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-03-1",
+      "osm_type": "node",
+      "zone_id": "NGP-03",
+      "category": "school",
+      "name": "Pratap Nagar Municipal School",
+      "lat": 21.102,
+      "lon": 79.0685,
+      "tags": {
+        "name": "Pratap Nagar Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-03-2",
+      "osm_type": "node",
+      "zone_id": "NGP-03",
+      "category": "park",
+      "name": "Pratap Nagar Neighbourhood Park",
+      "lat": 21.095,
+      "lon": 79.0745,
+      "tags": {
+        "name": "Pratap Nagar Neighbourhood Park",
+        "amenity": "park",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-03-3",
+      "osm_type": "node",
+      "zone_id": "NGP-03",
+      "category": "drinking_water",
+      "name": "Pratap Nagar Public Piao",
+      "lat": 21.097,
+      "lon": 79.0705,
+      "tags": {
+        "name": "Pratap Nagar Public Piao",
+        "amenity": "drinking_water",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-04-0",
+      "osm_type": "node",
+      "zone_id": "NGP-04",
+      "category": "hospital",
+      "name": "Manish Nagar Urban Health Centre",
+      "lat": 21.101,
+      "lon": 79.0985,
+      "tags": {
+        "name": "Manish Nagar Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-04-1",
+      "osm_type": "node",
+      "zone_id": "NGP-04",
+      "category": "school",
+      "name": "Manish Nagar Municipal School",
+      "lat": 21.102,
+      "lon": 79.0915,
+      "tags": {
+        "name": "Manish Nagar Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-04-2",
+      "osm_type": "node",
+      "zone_id": "NGP-04",
+      "category": "park",
+      "name": "Manish Nagar Neighbourhood Park",
+      "lat": 21.095,
+      "lon": 79.0975,
+      "tags": {
+        "name": "Manish Nagar Neighbourhood Park",
+        "amenity": "park",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-04-3",
+      "osm_type": "node",
+      "zone_id": "NGP-04",
+      "category": "drinking_water",
+      "name": "Manish Nagar Public Piao",
+      "lat": 21.097,
+      "lon": 79.0935,
+      "tags": {
+        "name": "Manish Nagar Public Piao",
+        "amenity": "drinking_water",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-05-0",
+      "osm_type": "node",
+      "zone_id": "NGP-05",
+      "category": "hospital",
+      "name": "Besa-Beltarodi Urban Health Centre",
+      "lat": 21.101,
+      "lon": 79.1215,
+      "tags": {
+        "name": "Besa-Beltarodi Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-05-1",
+      "osm_type": "node",
+      "zone_id": "NGP-05",
+      "category": "school",
+      "name": "Besa-Beltarodi Municipal School",
+      "lat": 21.102,
+      "lon": 79.1145,
+      "tags": {
+        "name": "Besa-Beltarodi Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-05-2",
+      "osm_type": "node",
+      "zone_id": "NGP-05",
+      "category": "drinking_water",
+      "name": "Besa-Beltarodi Public Piao",
+      "lat": 21.097,
+      "lon": 79.1165,
+      "tags": {
+        "name": "Besa-Beltarodi Public Piao",
+        "amenity": "drinking_water",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-06-0",
+      "osm_type": "node",
+      "zone_id": "NGP-06",
+      "category": "hospital",
+      "name": "Ajni Railway Colony Urban Health Centre",
+      "lat": 21.101,
+      "lon": 79.1445,
+      "tags": {
+        "name": "Ajni Railway Colony Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-06-1",
+      "osm_type": "node",
+      "zone_id": "NGP-06",
+      "category": "school",
+      "name": "Ajni Railway Colony Municipal School",
+      "lat": 21.102,
+      "lon": 79.1375,
+      "tags": {
+        "name": "Ajni Railway Colony Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-07-0",
+      "osm_type": "node",
+      "zone_id": "NGP-07",
+      "category": "hospital",
+      "name": "Dharampeth Urban Health Centre",
+      "lat": 21.129,
+      "lon": 79.0295,
+      "tags": {
+        "name": "Dharampeth Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-07-1",
+      "osm_type": "node",
+      "zone_id": "NGP-07",
+      "category": "school",
+      "name": "Dharampeth Municipal School",
+      "lat": 21.13,
+      "lon": 79.0225,
+      "tags": {
+        "name": "Dharampeth Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-07-2",
+      "osm_type": "node",
+      "zone_id": "NGP-07",
+      "category": "park",
+      "name": "Dharampeth Neighbourhood Park",
+      "lat": 21.123,
+      "lon": 79.0285,
+      "tags": {
+        "name": "Dharampeth Neighbourhood Park",
+        "amenity": "park",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-07-3",
+      "osm_type": "node",
+      "zone_id": "NGP-07",
+      "category": "drinking_water",
+      "name": "Dharampeth Public Piao",
+      "lat": 21.125,
+      "lon": 79.0245,
+      "tags": {
+        "name": "Dharampeth Public Piao",
+        "amenity": "drinking_water",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-07-4",
+      "osm_type": "node",
+      "zone_id": "NGP-07",
+      "category": "cooling_center",
+      "name": "Dharampeth Community Cooling Shelter",
+      "lat": 21.128,
+      "lon": 79.0275,
+      "tags": {
+        "name": "Dharampeth Community Cooling Shelter",
+        "amenity": "cooling_center",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-08-0",
+      "osm_type": "node",
+      "zone_id": "NGP-08",
+      "category": "hospital",
+      "name": "Ramdaspeth Urban Health Centre",
+      "lat": 21.129,
+      "lon": 79.0525,
+      "tags": {
+        "name": "Ramdaspeth Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-08-1",
+      "osm_type": "node",
+      "zone_id": "NGP-08",
+      "category": "school",
+      "name": "Ramdaspeth Municipal School",
+      "lat": 21.13,
+      "lon": 79.0455,
+      "tags": {
+        "name": "Ramdaspeth Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-08-2",
+      "osm_type": "node",
+      "zone_id": "NGP-08",
+      "category": "park",
+      "name": "Ramdaspeth Neighbourhood Park",
+      "lat": 21.123,
+      "lon": 79.0515,
+      "tags": {
+        "name": "Ramdaspeth Neighbourhood Park",
+        "amenity": "park",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-08-3",
+      "osm_type": "node",
+      "zone_id": "NGP-08",
+      "category": "drinking_water",
+      "name": "Ramdaspeth Public Piao",
+      "lat": 21.125,
+      "lon": 79.0475,
+      "tags": {
+        "name": "Ramdaspeth Public Piao",
+        "amenity": "drinking_water",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-08-4",
+      "osm_type": "node",
+      "zone_id": "NGP-08",
+      "category": "cooling_center",
+      "name": "Ramdaspeth Community Cooling Shelter",
+      "lat": 21.128,
+      "lon": 79.0505,
+      "tags": {
+        "name": "Ramdaspeth Community Cooling Shelter",
+        "amenity": "cooling_center",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-09-0",
+      "osm_type": "node",
+      "zone_id": "NGP-09",
+      "category": "hospital",
+      "name": "Dhantoli Urban Health Centre",
+      "lat": 21.129,
+      "lon": 79.0755,
+      "tags": {
+        "name": "Dhantoli Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-09-1",
+      "osm_type": "node",
+      "zone_id": "NGP-09",
+      "category": "school",
+      "name": "Dhantoli Municipal School",
+      "lat": 21.13,
+      "lon": 79.0685,
+      "tags": {
+        "name": "Dhantoli Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-09-2",
+      "osm_type": "node",
+      "zone_id": "NGP-09",
+      "category": "park",
+      "name": "Dhantoli Neighbourhood Park",
+      "lat": 21.123,
+      "lon": 79.0745,
+      "tags": {
+        "name": "Dhantoli Neighbourhood Park",
+        "amenity": "park",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-09-3",
+      "osm_type": "node",
+      "zone_id": "NGP-09",
+      "category": "drinking_water",
+      "name": "Dhantoli Public Piao",
+      "lat": 21.125,
+      "lon": 79.0705,
+      "tags": {
+        "name": "Dhantoli Public Piao",
+        "amenity": "drinking_water",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-10-0",
+      "osm_type": "node",
+      "zone_id": "NGP-10",
+      "category": "hospital",
+      "name": "Sitabuldi Core Urban Health Centre",
+      "lat": 21.129,
+      "lon": 79.0985,
+      "tags": {
+        "name": "Sitabuldi Core Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-10-1",
+      "osm_type": "node",
+      "zone_id": "NGP-10",
+      "category": "school",
+      "name": "Sitabuldi Core Municipal School",
+      "lat": 21.13,
+      "lon": 79.0915,
+      "tags": {
+        "name": "Sitabuldi Core Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-11-0",
+      "osm_type": "node",
+      "zone_id": "NGP-11",
+      "category": "hospital",
+      "name": "Mahal Old City Urban Health Centre",
+      "lat": 21.129,
+      "lon": 79.1215,
+      "tags": {
+        "name": "Mahal Old City Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-11-1",
+      "osm_type": "node",
+      "zone_id": "NGP-11",
+      "category": "school",
+      "name": "Mahal Old City Municipal School",
+      "lat": 21.13,
+      "lon": 79.1145,
+      "tags": {
+        "name": "Mahal Old City Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-11-2",
+      "osm_type": "node",
+      "zone_id": "NGP-11",
+      "category": "drinking_water",
+      "name": "Mahal Old City Public Piao",
+      "lat": 21.125,
+      "lon": 79.1165,
+      "tags": {
+        "name": "Mahal Old City Public Piao",
+        "amenity": "drinking_water",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-12-0",
+      "osm_type": "node",
+      "zone_id": "NGP-12",
+      "category": "hospital",
+      "name": "Sakkardara Urban Health Centre",
+      "lat": 21.129,
+      "lon": 79.1445,
+      "tags": {
+        "name": "Sakkardara Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-12-1",
+      "osm_type": "node",
+      "zone_id": "NGP-12",
+      "category": "school",
+      "name": "Sakkardara Municipal School",
+      "lat": 21.13,
+      "lon": 79.1375,
+      "tags": {
+        "name": "Sakkardara Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-13-0",
+      "osm_type": "node",
+      "zone_id": "NGP-13",
+      "category": "hospital",
+      "name": "Civil Lines Urban Health Centre",
+      "lat": 21.157,
+      "lon": 79.0295,
+      "tags": {
+        "name": "Civil Lines Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-13-1",
+      "osm_type": "node",
+      "zone_id": "NGP-13",
+      "category": "school",
+      "name": "Civil Lines Municipal School",
+      "lat": 21.158,
+      "lon": 79.0225,
+      "tags": {
+        "name": "Civil Lines Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-13-2",
+      "osm_type": "node",
+      "zone_id": "NGP-13",
+      "category": "park",
+      "name": "Civil Lines Neighbourhood Park",
+      "lat": 21.151,
+      "lon": 79.0285,
+      "tags": {
+        "name": "Civil Lines Neighbourhood Park",
+        "amenity": "park",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-13-3",
+      "osm_type": "node",
+      "zone_id": "NGP-13",
+      "category": "drinking_water",
+      "name": "Civil Lines Public Piao",
+      "lat": 21.153,
+      "lon": 79.0245,
+      "tags": {
+        "name": "Civil Lines Public Piao",
+        "amenity": "drinking_water",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-13-4",
+      "osm_type": "node",
+      "zone_id": "NGP-13",
+      "category": "cooling_center",
+      "name": "Civil Lines Community Cooling Shelter",
+      "lat": 21.156,
+      "lon": 79.0275,
+      "tags": {
+        "name": "Civil Lines Community Cooling Shelter",
+        "amenity": "cooling_center",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-14-0",
+      "osm_type": "node",
+      "zone_id": "NGP-14",
+      "category": "hospital",
+      "name": "Sadar Bazaar Urban Health Centre",
+      "lat": 21.157,
+      "lon": 79.0525,
+      "tags": {
+        "name": "Sadar Bazaar Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-14-1",
+      "osm_type": "node",
+      "zone_id": "NGP-14",
+      "category": "school",
+      "name": "Sadar Bazaar Municipal School",
+      "lat": 21.158,
+      "lon": 79.0455,
+      "tags": {
+        "name": "Sadar Bazaar Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-14-2",
+      "osm_type": "node",
+      "zone_id": "NGP-14",
+      "category": "park",
+      "name": "Sadar Bazaar Neighbourhood Park",
+      "lat": 21.151,
+      "lon": 79.0515,
+      "tags": {
+        "name": "Sadar Bazaar Neighbourhood Park",
+        "amenity": "park",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-14-3",
+      "osm_type": "node",
+      "zone_id": "NGP-14",
+      "category": "drinking_water",
+      "name": "Sadar Bazaar Public Piao",
+      "lat": 21.153,
+      "lon": 79.0475,
+      "tags": {
+        "name": "Sadar Bazaar Public Piao",
+        "amenity": "drinking_water",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-15-0",
+      "osm_type": "node",
+      "zone_id": "NGP-15",
+      "category": "hospital",
+      "name": "Gandhibagh Urban Health Centre",
+      "lat": 21.157,
+      "lon": 79.0755,
+      "tags": {
+        "name": "Gandhibagh Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-15-1",
+      "osm_type": "node",
+      "zone_id": "NGP-15",
+      "category": "school",
+      "name": "Gandhibagh Municipal School",
+      "lat": 21.158,
+      "lon": 79.0685,
+      "tags": {
+        "name": "Gandhibagh Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-15-2",
+      "osm_type": "node",
+      "zone_id": "NGP-15",
+      "category": "drinking_water",
+      "name": "Gandhibagh Public Piao",
+      "lat": 21.153,
+      "lon": 79.0705,
+      "tags": {
+        "name": "Gandhibagh Public Piao",
+        "amenity": "drinking_water",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-16-0",
+      "osm_type": "node",
+      "zone_id": "NGP-16",
+      "category": "hospital",
+      "name": "Itwari Market Urban Health Centre",
+      "lat": 21.157,
+      "lon": 79.0985,
+      "tags": {
+        "name": "Itwari Market Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-16-1",
+      "osm_type": "node",
+      "zone_id": "NGP-16",
+      "category": "school",
+      "name": "Itwari Market Municipal School",
+      "lat": 21.158,
+      "lon": 79.0915,
+      "tags": {
+        "name": "Itwari Market Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-17-0",
+      "osm_type": "node",
+      "zone_id": "NGP-17",
+      "category": "hospital",
+      "name": "Lakadganj Urban Health Centre",
+      "lat": 21.157,
+      "lon": 79.1215,
+      "tags": {
+        "name": "Lakadganj Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-17-1",
+      "osm_type": "node",
+      "zone_id": "NGP-17",
+      "category": "school",
+      "name": "Lakadganj Municipal School",
+      "lat": 21.158,
+      "lon": 79.1145,
+      "tags": {
+        "name": "Lakadganj Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-17-2",
+      "osm_type": "node",
+      "zone_id": "NGP-17",
+      "category": "drinking_water",
+      "name": "Lakadganj Public Piao",
+      "lat": 21.153,
+      "lon": 79.1165,
+      "tags": {
+        "name": "Lakadganj Public Piao",
+        "amenity": "drinking_water",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-18-0",
+      "osm_type": "node",
+      "zone_id": "NGP-18",
+      "category": "hospital",
+      "name": "Nandanvan Urban Health Centre",
+      "lat": 21.157,
+      "lon": 79.1445,
+      "tags": {
+        "name": "Nandanvan Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-18-1",
+      "osm_type": "node",
+      "zone_id": "NGP-18",
+      "category": "school",
+      "name": "Nandanvan Municipal School",
+      "lat": 21.158,
+      "lon": 79.1375,
+      "tags": {
+        "name": "Nandanvan Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-19-0",
+      "osm_type": "node",
+      "zone_id": "NGP-19",
+      "category": "hospital",
+      "name": "Seminary Hills Urban Health Centre",
+      "lat": 21.185,
+      "lon": 79.0295,
+      "tags": {
+        "name": "Seminary Hills Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-19-1",
+      "osm_type": "node",
+      "zone_id": "NGP-19",
+      "category": "school",
+      "name": "Seminary Hills Municipal School",
+      "lat": 21.186,
+      "lon": 79.0225,
+      "tags": {
+        "name": "Seminary Hills Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-19-2",
+      "osm_type": "node",
+      "zone_id": "NGP-19",
+      "category": "park",
+      "name": "Seminary Hills Neighbourhood Park",
+      "lat": 21.179,
+      "lon": 79.0285,
+      "tags": {
+        "name": "Seminary Hills Neighbourhood Park",
+        "amenity": "park",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-19-3",
+      "osm_type": "node",
+      "zone_id": "NGP-19",
+      "category": "drinking_water",
+      "name": "Seminary Hills Public Piao",
+      "lat": 21.181,
+      "lon": 79.0245,
+      "tags": {
+        "name": "Seminary Hills Public Piao",
+        "amenity": "drinking_water",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-19-4",
+      "osm_type": "node",
+      "zone_id": "NGP-19",
+      "category": "cooling_center",
+      "name": "Seminary Hills Community Cooling Shelter",
+      "lat": 21.184,
+      "lon": 79.0275,
+      "tags": {
+        "name": "Seminary Hills Community Cooling Shelter",
+        "amenity": "cooling_center",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-20-0",
+      "osm_type": "node",
+      "zone_id": "NGP-20",
+      "category": "hospital",
+      "name": "Mankapur Urban Health Centre",
+      "lat": 21.185,
+      "lon": 79.0525,
+      "tags": {
+        "name": "Mankapur Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-20-1",
+      "osm_type": "node",
+      "zone_id": "NGP-20",
+      "category": "school",
+      "name": "Mankapur Municipal School",
+      "lat": 21.186,
+      "lon": 79.0455,
+      "tags": {
+        "name": "Mankapur Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-20-2",
+      "osm_type": "node",
+      "zone_id": "NGP-20",
+      "category": "park",
+      "name": "Mankapur Neighbourhood Park",
+      "lat": 21.179,
+      "lon": 79.0515,
+      "tags": {
+        "name": "Mankapur Neighbourhood Park",
+        "amenity": "park",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-20-3",
+      "osm_type": "node",
+      "zone_id": "NGP-20",
+      "category": "drinking_water",
+      "name": "Mankapur Public Piao",
+      "lat": 21.181,
+      "lon": 79.0475,
+      "tags": {
+        "name": "Mankapur Public Piao",
+        "amenity": "drinking_water",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-21-0",
+      "osm_type": "node",
+      "zone_id": "NGP-21",
+      "category": "hospital",
+      "name": "Jaripatka Urban Health Centre",
+      "lat": 21.185,
+      "lon": 79.0755,
+      "tags": {
+        "name": "Jaripatka Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-21-1",
+      "osm_type": "node",
+      "zone_id": "NGP-21",
+      "category": "school",
+      "name": "Jaripatka Municipal School",
+      "lat": 21.186,
+      "lon": 79.0685,
+      "tags": {
+        "name": "Jaripatka Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-21-2",
+      "osm_type": "node",
+      "zone_id": "NGP-21",
+      "category": "drinking_water",
+      "name": "Jaripatka Public Piao",
+      "lat": 21.181,
+      "lon": 79.0705,
+      "tags": {
+        "name": "Jaripatka Public Piao",
+        "amenity": "drinking_water",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-22-0",
+      "osm_type": "node",
+      "zone_id": "NGP-22",
+      "category": "hospital",
+      "name": "Kamptee Road Urban Health Centre",
+      "lat": 21.185,
+      "lon": 79.0985,
+      "tags": {
+        "name": "Kamptee Road Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-22-1",
+      "osm_type": "node",
+      "zone_id": "NGP-22",
+      "category": "school",
+      "name": "Kamptee Road Municipal School",
+      "lat": 21.186,
+      "lon": 79.0915,
+      "tags": {
+        "name": "Kamptee Road Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-23-0",
+      "osm_type": "node",
+      "zone_id": "NGP-23",
+      "category": "hospital",
+      "name": "Pardi East Urban Health Centre",
+      "lat": 21.185,
+      "lon": 79.1215,
+      "tags": {
+        "name": "Pardi East Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-23-1",
+      "osm_type": "node",
+      "zone_id": "NGP-23",
+      "category": "school",
+      "name": "Pardi East Municipal School",
+      "lat": 21.186,
+      "lon": 79.1145,
+      "tags": {
+        "name": "Pardi East Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-23-2",
+      "osm_type": "node",
+      "zone_id": "NGP-23",
+      "category": "park",
+      "name": "Pardi East Neighbourhood Park",
+      "lat": 21.179,
+      "lon": 79.1205,
+      "tags": {
+        "name": "Pardi East Neighbourhood Park",
+        "amenity": "park",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-23-3",
+      "osm_type": "node",
+      "zone_id": "NGP-23",
+      "category": "drinking_water",
+      "name": "Pardi East Public Piao",
+      "lat": 21.181,
+      "lon": 79.1165,
+      "tags": {
+        "name": "Pardi East Public Piao",
+        "amenity": "drinking_water",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-24-0",
+      "osm_type": "node",
+      "zone_id": "NGP-24",
+      "category": "hospital",
+      "name": "Koradi Buffer Urban Health Centre",
+      "lat": 21.185,
+      "lon": 79.1445,
+      "tags": {
+        "name": "Koradi Buffer Urban Health Centre",
+        "amenity": "hospital",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-24-1",
+      "osm_type": "node",
+      "zone_id": "NGP-24",
+      "category": "school",
+      "name": "Koradi Buffer Municipal School",
+      "lat": 21.186,
+      "lon": 79.1375,
+      "tags": {
+        "name": "Koradi Buffer Municipal School",
+        "amenity": "school",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-24-2",
+      "osm_type": "node",
+      "zone_id": "NGP-24",
+      "category": "park",
+      "name": "Koradi Buffer Neighbourhood Park",
+      "lat": 21.179,
+      "lon": 79.1435,
+      "tags": {
+        "name": "Koradi Buffer Neighbourhood Park",
+        "amenity": "park",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    },
+    {
+      "osm_id": "sample-NGP-24-3",
+      "osm_type": "node",
+      "zone_id": "NGP-24",
+      "category": "drinking_water",
+      "name": "Koradi Buffer Public Piao",
+      "lat": 21.181,
+      "lon": 79.1395,
+      "tags": {
+        "name": "Koradi Buffer Public Piao",
+        "amenity": "drinking_water",
+        "source": "sample"
+      },
+      "observed_at": "2026-11-27T13:08:41.225200+00:00",
+      "retrieved_at": "2026-11-27T13:08:41.225200+00:00",
+      "data_year": 2025,
+      "provider": "SAMPLE (OpenStreetMap Overpass ODbL schema)",
+      "status": "SAMPLE"
+    }
+  ]
+}
