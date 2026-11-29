@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: heatshield-nagpur-backend
+    env: python
+    region: singapore
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: SUPABASE_URL
+        value: https://wayeovirctzqtzgownzd.supabase.co
+      - key: SUPABASE_ANON_KEY
+        value: sb_publishable_-duKdnvVyuQAx9MliYYT1w_4lm-AVBl
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        value: sb_secret_QLbWiRXJ7kqlItFrcL_hCA_zDrLzST-
+      - key: SUPABASE_JWT_SECRET
+        value: 53dffa4d-e9c8-4486-b0fb-1c19b5939b1b
+      - key: SUPABASE_STORAGE_BUCKET
+        value: community-reports
+      - key: OPEN_METEO_ENABLED
+        value: "true"
