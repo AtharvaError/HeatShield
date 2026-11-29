@@ -91,11 +91,11 @@ export function HeatMap({
     if (tileRef.current) {
       map.removeLayer(tileRef.current)
     }
-    const url = darkMode
-      ? 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png'
-      : 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png'
+    // ponytail: keyless OSM tiles; CARTO basemaps now serve a watermarked
+    // "API key required" placeholder. Swap back to CARTO + key for production styling.
+    const url = 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png'
     tileRef.current = L.tileLayer(url, {
-      attribution: '&copy; OpenStreetMap &copy; CARTO',
+      attribution: '&copy; OpenStreetMap contributors',
       maxZoom: 18,
     }).addTo(map)
   }, [darkMode])
